@@ -17,7 +17,7 @@
 ### playWord
 > The user wants to use a chosen word in the game.
 - advanceStep - wordCode - triesLeft
-    - wordCode: a code that indicates whether the letter is correct, incorrect, or in the wrong position
+    - wordCode: a code that indicates whether the letter is correct, incorrect, or in the wrong position (see [Codewords](https://github.com/namuuu/badle-royale/wiki/Miscellaneous#codewords))
     - triesLeft: The number of tries left before being automatically ejected out of the game.
 - success
     - The user succesfully guessed the word!
