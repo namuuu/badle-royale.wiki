@@ -9,7 +9,10 @@ You can then use the `/app/hub.exe` executable to launch a server. To connect as
 ## Requests
 
 Every requests follow this form:
--  
+-  {request_name}-{arg1}-{arg2}-...
+
+All of the requests are documented in the following pages:
+1. [User Requests](https://github.com/namuuu/badle-royale/wiki/User-Requests)
 
 ## Contributors
 

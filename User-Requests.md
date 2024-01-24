@@ -28,7 +28,23 @@
 ### joinLobby
 > Sends a connection request to the Lobby
 
+### playWord
+> Input a word to the Lobby
+- advanceStep - codeword - triesLeft
+    - codeword: a code that indicates whether the letter is correct, incorrect, or in the wrong position [^1]
+    - triesLeft: The number of tries left before being automatically ejected out of the game
+- success
+    - The user succesfully guessed the word
+- outOfTries
+    - The user guessed wrong and is now out of attempts
+
 ## Responses received from the Lobby
 ### joinLobby
 > Confirmation of your connection if successful
 - joinSuccess
+- serverUnavailable
+	- The server is currently in an unavailable state (the game has already started, ended...)
+- serverFull
+	- The server has reached its maximum player capacity
+
+[^1]: Codewords are explained in further details in the Miscalleneous section.
