@@ -31,7 +31,7 @@
 ### playWord
 > Input a word to the Lobby
 - advanceStep - codeword - triesLeft
-    - codeword: a code that indicates whether the letter is correct, incorrect, or in the wrong position [^1]
+    - codeword: a code that indicates whether the letter is correct, incorrect, or in the wrong position (see [Codewords](https://github.com/namuuu/badle-royale/wiki/Miscellaneous#codewords))
     - triesLeft: The number of tries left before being automatically ejected out of the game
 - success
     - The user succesfully guessed the word
@@ -46,5 +46,3 @@
 	- The server is currently in an unavailable state (the game has already started, ended...)
 - serverFull
 	- The server has reached its maximum player capacity
-
-[^1]: Codewords are explained in further details in the Miscalleneous section.
