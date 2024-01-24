@@ -1,4 +1,4 @@
-# Miscallenous
+# Miscellaneous
 > [!NOTE]
 > This section will categorize every information that didn't seem to fit in any other pages.
 
