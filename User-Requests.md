@@ -10,7 +10,7 @@
 ## Responses received from the Hub
 ### requireLobbyFromCode
 > IP and Port associated to the requested code
-- lobbyFound - ip - port (200)
+- lobbyFound - ip - port - code (200)
 	- The request has been successful
 - lobbyNotFound (500)
 	- The lobby doesn't exist
