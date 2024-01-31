@@ -16,6 +16,8 @@
 	- The lobby doesn't exist
 - lobbyUnavailable (501)
 	- The lobby is unavailable (maximum players reached, lobby has already started)
+- missingArgument (506)
+	- The hub didn't receive a proper code to search
 
 ### createLobby
 > All the information associated to the Lobby you created
