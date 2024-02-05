@@ -30,6 +30,9 @@
 ### joinLobby (102)
 > Sends a connection request to the Lobby
 
+### startGame (107)
+> Sends a Start Game Request
+
 ### playWord (103)
 > Input a word to the Lobby
 - word
@@ -55,3 +58,5 @@
 
 ### gameStart (106)
 > The Lobby signals to the user that the game just began.
+- unabletoStart(506)
+	- The Lobby is unable to start the game
