@@ -32,9 +32,15 @@
 
 ### startGame (107)
 > Sends a Start Game Request
+- gameStart (106)
+	- The Lobby has started and ready to play a game
+- unabletoStart(506)
+	- The Lobby is unable to start the game
 
 ### playWord (103)
 > Input a word to the Lobby
+- idPlayer
+	- indicates which player just played
 - word
 	- The word the user wants to use as its input
 
@@ -42,6 +48,7 @@
 ### joinLobby (104)
 > Confirmation of your connection if successful
 - joinSuccess (202)
+	- You will receive your idPlayer as argument
 - serverUnavailable (503)
 	- The server is currently in an unavailable state (the game has already started, ended...)
 - serverFull (504)
@@ -58,5 +65,6 @@
 
 ### gameStart (106)
 > The Lobby signals to the user that the game just began.
-- unabletoStart(506)
-	- The Lobby is unable to start the game
+
+### endRound(108)
+> Data sent by the lobby that indicates that the current round is finished, therefore the user must stop playing the round
