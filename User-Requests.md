@@ -55,9 +55,9 @@
 	- The server has reached its maximum player capacity
 
 ### answerWord (105)
-- advanceStep - codeword - triesLeft (203)
+- advanceStep - codeword - previousWord (203)
     - codeword: a code that indicates whether the letter is correct, incorrect, or in the wrong position (see [Codewords](https://github.com/namuuu/badle-royale/wiki/Miscellaneous#codewords))
-    - triesLeft: The number of tries left before being automatically ejected out of the game
+    - previousWord: The word previously played
 - success (204)
     - The user succesfully guessed the word
 - outOfTries (505)
