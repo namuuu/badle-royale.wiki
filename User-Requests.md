@@ -66,5 +66,8 @@
 ### gameStart (106)
 > The Lobby signals to the user that the game just began.
 
-### endRound(108)
+### startRound(108)
+> Data sent by the lobby that indicates a new round starting, also giving the size of the new word.
+
+### endRound(109)
 > Data sent by the lobby that indicates that the current round is finished, therefore the user must stop playing the round
