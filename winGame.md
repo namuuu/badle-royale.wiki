@@ -1,1 +1,0 @@
-The lobby send a message when a user is the last to play (winner)
